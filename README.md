@@ -1,5 +1,7 @@
 # My Personal Blog/Website
 
+> [!IMPORTANT]
+> This project is on its sunset. I wasn't happy with the workflow i've had around markdown files and nuxt eco-system. I'm migrating to a brand new blog built with Rails, which features an powerful "WSIWYG" editor. Check it out at [here.](https://newblog.parsajr.ir/)
 ### Todo: 
 - [x]  Dark Mode / Light Mode Switch
 - [x]  Table of content
